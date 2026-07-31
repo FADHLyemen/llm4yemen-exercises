@@ -1,0 +1,23 @@
+{
+    "book_id": "week-6-freelancing",
+    "book_title_ar": "العمل الحرّ بالذكاء الاصطناعي",
+    "book_title_en": "AI-Powered Freelancing",
+    "week": 6,
+    "track": "A",
+    "pdf_path": "/mnt/user-data/uploads/1778038061452_ai-freelancing-guide.pdf",
+    "_notes": "Ranges verified during previous session (Week 6 fully extracted).",
+    "chapters": [
+        {"num": 1,  "title_ar": "لماذا الذكاء الاصطناعي يفتح فرصاً غير مسبوقة للعرب", "title_en": "Why AI Opens Unprecedented Opportunities for Arabs", "ar_range": [533, 631],   "en_range": [6302, 6394]},
+        {"num": 2,  "title_ar": "المنصّات — أيّها لأيّ تخصّص",                       "title_en": "The Platforms — Which One for Which Specialty",       "ar_range": [1041, 1129], "en_range": [6743, 6855]},
+        {"num": 3,  "title_ar": "اختيار تخصّص مربح",                                "title_en": "Choosing a Profitable Specialization",                "ar_range": [1436, 1529], "en_range": [7130, 7214]},
+        {"num": 4,  "title_ar": "بناء ملفّ تعريفي قويّ",                             "title_en": "Building a Strong Profile",                            "ar_range": [1931, 2061], "en_range": [7585, 7691]},
+        {"num": 5,  "title_ar": "بناء معرض الأعمال من الصفر",                       "title_en": "Building a Portfolio from Zero",                       "ar_range": [2355, 2486], "en_range": [7981, 8100]},
+        {"num": 6,  "title_ar": "كتابة عروض فائزة — العشرون قالباً",                 "title_en": "Writing Winning Proposals — 20 Templates",             "ar_range": [3084, 3149], "en_range": [8640, 8730]},
+        {"num": 7,  "title_ar": "التسعير — من المبتدئ إلى الخبير",                   "title_en": "Pricing — From Beginner to Expert",                    "ar_range": [3395, 3498], "en_range": [8989, 9099]},
+        {"num": 8,  "title_ar": "التواصل مع العميل — من أوّل رسالة إلى التسليم",       "title_en": "Client Communication — First Message to Delivery",     "ar_range": [3871, 3942], "en_range": [9472, 9539]},
+        {"num": 9,  "title_ar": "استلام المدفوعات في اليمن",                        "title_en": "Receiving Payments in Yemen",                          "ar_range": [4235, 4336], "en_range": [9858, 9951]},
+        {"num": 10, "title_ar": "التحديات الخاصّة باليمن",                          "title_en": "Yemen-Specific Challenges",                            "ar_range": [4659, 4731], "en_range": [10298, 10366]},
+        {"num": 11, "title_ar": "بناء سمعة وتقييمات خمس نجوم",                     "title_en": "Building Reputation & Five-Star Reviews",              "ar_range": [5002, 5074], "en_range": [10597, 10657]},
+        {"num": 12, "title_ar": "من العمل الحرّ إلى وكالة صغيرة",                   "title_en": "From Freelancer to Small Agency",                      "ar_range": [5452, 5914], "en_range": [10984, 11172]}
+    ]
+}

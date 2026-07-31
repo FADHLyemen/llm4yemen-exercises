@@ -1,0 +1,23 @@
+{
+    "book_id": "week-5b-ai-agents-mcp",
+    "book_title_ar": "الوكلاء الأذكياء و بروتوكول MCP",
+    "book_title_en": "AI Agents and MCP",
+    "week": 5,
+    "track": "B",
+    "pdf_path": "/mnt/user-data/uploads/ai-agents-mcp.pdf",
+    "_notes": "Section starts from pdftotext (no -layout). Ends use next-section-start minus 1. Verify one chapter before mass-running.",
+    "chapters": [
+        {"num": 1,  "title_ar": "ما هو الوكيل الذكيّ ومتى نحتاجه",       "title_en": "What an AI Agent Is and When We Need One",         "ar_range": [753,  1295], "en_range": [11047, 11552]},
+        {"num": 2,  "title_ar": "استدعاء الأدوات — الأساس",             "title_en": "Tool Calling — The Foundation",                    "ar_range": [1296, 1867], "en_range": [11553, 12103]},
+        {"num": 3,  "title_ar": "حلقة الوكيل — Plan, Act, Observe",     "title_en": "The Agent Loop",                                    "ar_range": [1868, 2421], "en_range": [12104, 12690]},
+        {"num": 4,  "title_ar": "بروتوكول MCP",                         "title_en": "The Model Context Protocol",                        "ar_range": [2422, 3330], "en_range": [12691, 13538]},
+        {"num": 5,  "title_ar": "بناء أوّل خادم MCP من الصفر",           "title_en": "Building Your First MCP Server",                    "ar_range": [3331, 3998], "en_range": [13539, 14130]},
+        {"num": 6,  "title_ar": "خوادم MCP الجاهزة",                    "title_en": "Ready-Made MCP Servers",                             "ar_range": [3999, 4610], "en_range": [14131, 14746]},
+        {"num": 7,  "title_ar": "Claude Code كوكيل برمجة كامل",         "title_en": "Claude Code as a Complete Coding Agent",             "ar_range": [4611, 5196], "en_range": [14747, 15251]},
+        {"num": 8,  "title_ar": "أنماط متقدّمة — الوكلاء المتعدّدون",       "title_en": "Advanced Patterns — Multi-Agent",                    "ar_range": [5197, 5836], "en_range": [15252, 15816]},
+        {"num": 9,  "title_ar": "الذاكرة طويلة المدى للوكلاء",           "title_en": "Long-Term Memory for Agents",                        "ar_range": [5837, 6502], "en_range": [15817, 16413]},
+        {"num": 10, "title_ar": "الأمان والحدود والإنسان في الحلقة",      "title_en": "Safety, Boundaries, and Human-in-the-Loop",          "ar_range": [6503, 7081], "en_range": [16414, 16979]},
+        {"num": 11, "title_ar": "مشاريع عمليّة — أربعة أنماط",           "title_en": "Practical Projects — Four Agent Patterns",           "ar_range": [7082, 7733], "en_range": [16980, 17592]},
+        {"num": 12, "title_ar": "اقتصاديّات الوكلاء والنشر",             "title_en": "Agent Economics and Production Deployment",           "ar_range": [7734, 8300], "en_range": [17593, 18500]}
+    ]
+}

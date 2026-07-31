@@ -1,0 +1,21 @@
+{
+    "book_id": "week-1-prompt-engineering",
+    "book_title_ar": "هندسة الأوامر",
+    "book_title_en": "Prompt Engineering",
+    "week": 1,
+    "track": "A+B",
+    "pdf_path": "/mnt/user-data/uploads/prompt-engineering-llm4yemen.pdf",
+    "_notes": "Ranges based on pdftotext (no -layout) line numbers. Section ends use next-section-start minus 1. Verify one chapter output before mass-running; adjust ranges if needed.",
+    "chapters": [
+        {"num": 1,  "title_ar": "لماذا هندسة الأوامر مهارة العصر",             "title_en": "Why Prompt Engineering Is the Skill of Our Era",   "ar_range": [511, 885],   "en_range": [5244, 5631]},
+        {"num": 2,  "title_ar": "كيف يفكّر النموذج اللغويّ الكبير",              "title_en": "How an LLM Thinks",                                "ar_range": [886, 1228],  "en_range": [5632, 5986]},
+        {"num": 3,  "title_ar": "العناصر الستّة للأمر الفعّال",                   "title_en": "The Six Elements of an Effective Prompt",          "ar_range": [1229, 1565], "en_range": [5987, 6324]},
+        {"num": 4,  "title_ar": "تقنيات أساسيّة — Zero-shot و Few-shot",         "title_en": "Foundational Techniques — Zero-shot, Few-shot",     "ar_range": [1566, 1922], "en_range": [6325, 6640]},
+        {"num": 5,  "title_ar": "تقنيات متقدّمة — Tree-of-Thoughts",             "title_en": "Advanced Techniques — Tree-of-Thoughts",           "ar_range": [1923, 2358], "en_range": [6641, 7033]},
+        {"num": 6,  "title_ar": "الأوامر الهيكليّة — XML و Markdown",             "title_en": "Structured Prompts — XML and Markdown",            "ar_range": [2359, 2656], "en_range": [7034, 7309]},
+        {"num": 7,  "title_ar": "إدارة السياق الطويل والمستندات",                 "title_en": "Managing Long Context and Large Documents",        "ar_range": [2657, 3161], "en_range": [7310, 7686]},
+        {"num": 8,  "title_ar": "الأوامر للترجمة والكتابة الأكاديميّة",              "title_en": "Prompts for Translation and Academic Writing",     "ar_range": [3162, 3598], "en_range": [7687, 8051]},
+        {"num": 9,  "title_ar": "الأمان والحدود — Prompt Injection",             "title_en": "Security and Boundaries — Prompt Injection",       "ar_range": [3599, 4376], "en_range": [8052, 8578]},
+        {"num": 10, "title_ar": "بناء مكتبة الأوامر الشخصيّة",                    "title_en": "Building a Personal Prompt Library",               "ar_range": [4377, 4812], "en_range": [8579, 9083]}
+    ]
+}

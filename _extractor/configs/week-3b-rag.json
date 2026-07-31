@@ -1,0 +1,23 @@
+{
+    "book_id": "week-3b-rag-engineering",
+    "book_title_ar": "التوليد المعزّز بالاسترجاع",
+    "book_title_en": "RAG Engineering",
+    "week": 3,
+    "track": "B",
+    "pdf_path": "/mnt/user-data/uploads/rag-engineering-guide.pdf",
+    "_notes": "Line ranges from pdftotext (no -layout). Ends use next-section-start minus 1. Verify one chapter before mass-running.",
+    "chapters": [
+        {"num": 1,  "title_ar": "لماذا RAG — مشكلة الهلوسة",           "title_en": "Why RAG — The Hallucination Problem",              "ar_range": [715,  1346], "en_range": [9777,  10454]},
+        {"num": 2,  "title_ar": "البنية الأساسيّة لنظام RAG",           "title_en": "RAG Architecture — Five Stages",                    "ar_range": [1347, 1872], "en_range": [10455, 11025]},
+        {"num": 3,  "title_ar": "التضمينات (Embeddings)",              "title_en": "Embeddings — How They Work",                        "ar_range": [1873, 2483], "en_range": [11026, 11643]},
+        {"num": 4,  "title_ar": "استراتيجيّات تقسيم النصوص",             "title_en": "Text Chunking Strategies",                          "ar_range": [2484, 3078], "en_range": [11644, 12245]},
+        {"num": 5,  "title_ar": "قواعد البيانات المتجهيّة",              "title_en": "Vector Databases",                                  "ar_range": [3079, 3661], "en_range": [12246, 12867]},
+        {"num": 6,  "title_ar": "بناء نظام RAG كامل بـ LangChain",      "title_en": "Building a Full RAG with LangChain",               "ar_range": [3662, 4339], "en_range": [12868, 13588]},
+        {"num": 7,  "title_ar": "RAG المتقدّم — البحث الهجين",           "title_en": "Advanced RAG — Hybrid Search & Reranking",         "ar_range": [4340, 4953], "en_range": [13589, 14202]},
+        {"num": 8,  "title_ar": "GraphRAG و Agentic RAG",              "title_en": "GraphRAG and Agentic RAG",                          "ar_range": [4954, 5455], "en_range": [14203, 14709]},
+        {"num": 9,  "title_ar": "تقييم أنظمة RAG",                     "title_en": "Evaluating RAG Systems",                            "ar_range": [5456, 6033], "en_range": [14710, 15302]},
+        {"num": 10, "title_ar": "بناء نظام RAG للمحتوى الإسلامي",      "title_en": "RAG for Islamic Content",                            "ar_range": [6034, 6587], "en_range": [15303, 15858]},
+        {"num": 11, "title_ar": "RAG للمستندات الأكاديميّة",             "title_en": "RAG for Arabic Academic Documents",                 "ar_range": [6588, 7301], "en_range": [15859, 16593]},
+        {"num": 12, "title_ar": "النشر والإنتاج",                       "title_en": "Deployment & Production",                            "ar_range": [7302, 8000], "en_range": [16594, 18000]}
+    ]
+}
