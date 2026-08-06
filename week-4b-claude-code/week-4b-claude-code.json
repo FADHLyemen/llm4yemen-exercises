@@ -1,0 +1,19 @@
+{
+    "book_id": "week-4b-claude-code",
+    "book_title_ar": "البرمجة بالذكاء الاصطناعي — Claude Code من الصفر إلى الإنتاج",
+    "book_title_en": "AI-Assisted Coding with Claude Code: From Zero to Deployed",
+    "week": 4,
+    "track": "B",
+    "pdf_path": "/tmp/book.pdf",
+    "_notes": "Section starts from pdftotext (no -layout). Ranges = Exercises/التمارين marker line .. line before next chapter (\\f). This book uses Easy/Medium/Hard (سهل/متوسط/صعب) difficulty labels, three per chapter.",
+    "chapters": [
+        {"num": 1, "title_ar": "كيف يعمل Claude من الداخل",            "title_en": "How Claude Works Under the Hood",        "ar_range": [465,  476],  "en_range": [3916, 3943]},
+        {"num": 2, "title_ar": "أوّل استدعاء API لك",                  "title_en": "Your First API Call",                    "ar_range": [813,  822],  "en_range": [4300, 4312]},
+        {"num": 3, "title_ar": "هندسة التعليمات للمطوّرين",            "title_en": "Prompt Engineering for Developers",      "ar_range": [1144, 1155], "en_range": [4681, 4692]},
+        {"num": 4, "title_ar": "بناء تطبيقات حقيقية",                 "title_en": "Building Real Applications",             "ar_range": [1590, 1598], "en_range": [5163, 5174]},
+        {"num": 5, "title_ar": "Claude Code — التطوير من الطرفية",     "title_en": "Claude Code — Terminal-First Development", "ar_range": [1855, 1867], "en_range": [5491, 5509]},
+        {"num": 6, "title_ar": "البثّ والملفّات والرؤية",              "title_en": "Streaming, Files, and Vision",           "ar_range": [2371, 2381], "en_range": [6041, 6051]},
+        {"num": 7, "title_ar": "انشر وبِع",                          "title_en": "Deploy and Sell",                        "ar_range": [2768, 2776], "en_range": [6464, 6477]},
+        {"num": 8, "title_ar": "عادات الإنتاج والأمان",              "title_en": "Production Habits and Safety",           "ar_range": [3132, 3144], "en_range": [6873, 6886]}
+    ]
+}
